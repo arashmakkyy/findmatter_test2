@@ -1,0 +1,11 @@
+{
+  "name": "hexer 1.9141",
+  "description": "شروع ریفکتور و ریدیزاین کامل",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
